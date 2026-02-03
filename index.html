@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shadow Steps</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="panel">
+      <h1>Shadow Steps</h1>
+      <p>
+        Vind alle echo's en bereik de uitgang. Elke stap laat een schaduw achter die
+        3 beurten blokkeert. Gebruik de pijltjestoetsen of WASD. Spatie = wachten.
+      </p>
+      <div class="stats">
+        <div><strong>Echo's:</strong> <span id="echoes">0</span>/3</div>
+        <div><strong>Zetten:</strong> <span id="moves">0</span>/40</div>
+        <div><strong>Status:</strong> <span id="status">Speel!</span></div>
+      </div>
+      <button id="restart">Opnieuw</button>
+      <div class="legend">
+        <div><span class="swatch player"></span> Speler</div>
+        <div><span class="swatch exit"></span> Uitgang</div>
+        <div><span class="swatch echo"></span> Echo</div>
+        <div><span class="swatch shadow"></span> Schaduw</div>
+      </div>
+    </section>
+    <section class="board">
+      <canvas id="game" width="560" height="560" aria-label="Shadow Steps spelbord"></canvas>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
