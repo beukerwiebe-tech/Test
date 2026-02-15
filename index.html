@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daytona Racer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel">
+        <h1>🏁 Daytona Racer</h1>
+        <p>
+          Rijd 3 rondes op een Daytona-geïnspireerde ovaal en versla de AI.
+        </p>
+        <ul>
+          <li><strong>Sturen:</strong> ← en →</li>
+          <li><strong>Gas:</strong> ↑</li>
+          <li><strong>Rem:</strong> ↓</li>
+          <li><strong>Reset:</strong> R</li>
+        </ul>
+        <div class="stats">
+          <p>Ronde: <span id="lap">1</span>/3</p>
+          <p>Positie: <span id="position">1</span>/4</p>
+          <p>Snelheid: <span id="speed">0</span> km/u</p>
+          <p class="status" id="status">Klaar voor de start...</p>
+        </div>
+      </section>
+      <canvas id="game" width="1000" height="600" aria-label="Daytona racebaan"></canvas>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
